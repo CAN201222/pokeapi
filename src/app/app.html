@@ -1,3 +1,10 @@
-<h1>hi world</h1>
-<app-mi-lista></app-mi-lista>
+<h1>consumo de APIs</h1>
+
+<ul *ngFor="let personaje of personajes">
+  <li style="list-style: none; text-align: center; display: inline-block;">
+    <img [src]="personaje.sprites.front_default" [alt]="personaje.name" />
+    <p>{{ personaje.name }}</p>
+  </li>
+</ul>
+
 <router-outlet />
